@@ -12,6 +12,8 @@ This fork of [TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.
 adds a handful of opt-in indicators. Everything below is disabled by default and
 toggled from Settings.
 
+![boring.notch preview](docs/images/boring-notch.webp)
+
 | Feature | Where | Settings pane |
 | --- | --- | --- |
 | Weather (temperature + conditions) | Closed notch | System |
